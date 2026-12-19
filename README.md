@@ -20,10 +20,20 @@ Started Guide before diving in below.
 How can I access the API? You need to contact us or send us email to get beta access to our API.
 If you can't find your question answered on our FAQs, please send us mail at developers@etmdb.com
 
+# Links
+
+- Website: [etmdb.com](https://etmdb.com/)
+- API documentation: [etmdb.com/api/docs](https://etmdb.com/api/docs/)
+- API endpoints: [Swagger](https://etmdb.com/api/docs/endpoints/) and [ReDoc](https://etmdb.com/api/docs/redoc/)
+- Source: [github.com/etmdb](https://github.com/etmdb)
+- Social: [Facebook](https://www.facebook.com/etmdb), [Instagram](https://www.instagram.com/ethiomovies/),
+  [TikTok](https://www.tiktok.com/@ethiomovies), [YouTube](https://www.youtube.com/channel/UCJkW038f_1F4yi1lWQal8rQ),
+  [Pinterest](https://www.pinterest.com/ethmdb/)
+
 # Authors
 
 [Dawit Nida](https://github.com/dawitnida) & [Eyob Woldergiorgis](https://github.com/eyobw)
 
 Let's write our movie history together. (የሃገራችንን ፊልም ታሪክ በጋራ እንፃፍ)
 
-© 2019 [EtMDB](https://etmdb.com)
+© 2019-2026 [EtMDB](https://etmdb.com)
