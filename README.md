@@ -36,4 +36,4 @@ If you can't find your question answered on our FAQs, please send us mail at dev
 
 Let's write our movie history together. (የሃገራችንን ፊልም ታሪክ በጋራ እንፃፍ)
 
-© 2019-2026 [EtMDB](https://etmdb.com)
+© 2027 [EtMDB](https://etmdb.com)
